@@ -2,6 +2,8 @@
 
 A free interior design block theme for interior designers, decorators, architects and home styling studios.
 
+[![Interior Design FSE Theme home page](screenshot.png)](https://designorbital.com/wordpress-theme/free-interior-design-fse-architecture-decoration-wordpress-theme/)
+
 **[Download Interior Design FSE Theme](https://github.com/designorbital/interior-design-fse-theme/releases/latest/download/interior-design-fse-theme.zip)** (always the latest version)
 
 Theme page: https://designorbital.com/wordpress-theme/free-interior-design-fse-architecture-decoration-wordpress-theme/
